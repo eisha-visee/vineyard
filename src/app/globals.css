@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4e1e28;
+  --color-on-primary: #fffbff;
+  --color-primary-container: #ffecee;
+  --color-secondary: #394c36;
+  --color-on-secondary: #ffffff;
+  --color-tertiary: #994626;
+  --color-terracotta-accent: #b85d3b;
+  --color-surface: #f7f4ee;
+  --color-on-surface: #370c16;
+  --color-on-surface-variant: #524345;
+  --color-surface-container: #f3f0ea;
+  --color-surface-sage: #ebefe7;
+  --color-on-surface-sage: #233521;
+  --color-surface-mat: #fefcf9;
+  --color-outline: #c9c6c1;
+  --color-outline-variant: #e5e2dc;
+  --color-success: #233521;
+  --color-error: #ba1a1a;
+
+  --font-display: var(--font-instrument-serif), Georgia, serif;
+  --font-body: var(--font-lato), system-ui, sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --text-display-xl: 72px;
+  --text-display-xl--line-height: 76px;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-xl-mobile: 40px;
+  --text-display-xl-mobile--line-height: 44px;
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 60px;
+  --text-display-lg--letter-spacing: -0.015em;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 46px;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-md: 32px;
+  --text-headline-md--line-height: 38px;
+  --text-title-lg: 26px;
+  --text-title-lg--line-height: 32px;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 26px;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 22px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.08em;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.14em;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

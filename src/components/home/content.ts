@@ -1,0 +1,70 @@
+export const NAV_LINKS = [
+  { label: "Vineyard + Mercato", href: "#vineyard-mercato" },
+  { label: "Flower Farm", href: "#flower-farm" },
+  { label: "Our Story", href: "#our-story" },
+  { label: "In Season", href: "#whats-in-season" },
+] as const;
+
+export const SEASONAL_OFFERINGS = [
+  {
+    eyebrow: "Spring Harvest",
+    eyebrowClass: "text-tertiary",
+    title: "Spring Tulip CSA",
+    description:
+      "Weekly field-cut heirloom tulips harvested at peak bud and wrapped in kraft paper for your table.",
+    image: "/images/home/tulip-csa.png",
+    alt: "Kraft-wrapped bouquet of fresh spring tulips from the Lost Acres CSA",
+    cta: "Reserve Tulip CSA",
+    href: "#spring-tulip-csa",
+  },
+  {
+    eyebrow: "Late Summer & Fall",
+    eyebrowClass: "text-secondary",
+    title: "Pick-Your-Own Dahlia Season",
+    description:
+      "Wander the late-summer rows with snips in hand and compose your own vibrant seasonal arrangement.",
+    image: "/images/home/dahlias.png",
+    alt: "Deep burgundy dahlias arranged inside the whitewashed farm barn",
+    cta: "Explore PYO Dahlias",
+    href: "#pyo-dahlia-season",
+  },
+  {
+    eyebrow: "Cellar & Pantry",
+    eyebrowClass: "text-tertiary",
+    title: "Featured Wines & Mercato",
+    description:
+      "Estate-grown pours alongside new Mediterranean arrivals: small-batch olive oils, cheeses, and pantry goods.",
+    image: "/images/home/vineyard-mercato.png",
+    alt: "Featured estate wines and new Mediterranean Mercato provisions",
+    cta: "View Wine & Mercato",
+    href: "#featured-wines-mercato",
+  },
+] as const;
+
+export const VISIT_DETAILS = [
+  {
+    icon: "location",
+    label: "Location",
+    primary: "80 Lost Acres Road, North Granby, CT 06060",
+    secondary: "860.324.9481 · On-site vineyard & flower farm parking",
+  },
+  {
+    icon: "wine",
+    label: "Vineyard + Mercato Hours",
+    primary: "Friday & Saturday: 12:00 PM – 6:00 PM",
+    secondary: "Sunday: 12:00 PM – 5:00 PM",
+  },
+  {
+    icon: "flower",
+    label: "Flower Farm Hours",
+    primary: "Seasonal Pick-Your-Own & CSA",
+    secondary: "Spring Tulip & Late-Summer Dahlia openings announced seasonally",
+  },
+] as const;
+
+export const FOOTER_LINKS = [
+  { label: "Vineyard + Mercato", href: "#vineyard-mercato" },
+  { label: "Flower Farm", href: "#flower-farm" },
+  { label: "Our Story", href: "#our-story" },
+  { label: "Visit", href: "#plan-your-visit" },
+] as const;

@@ -1,0 +1,38 @@
+import Image from "next/image";
+import type { ReactNode } from "react";
+
+type FramedImageProps = {
+  src: string;
+  alt: string;
+  aspect?: "4/3" | "3/4";
+  caption?: ReactNode;
+  sizes?: string;
+  className?: string;
+};
+
+const ASPECTS = {
+  "4/3": "aspect-[4/3]",
+  "3/4": "aspect-[3/4]",
+} as const;
+
+export function FramedImage({
+  src,
+  alt,
+  aspect = "4/3",
+  caption,
+  sizes = "(min-width: 1024px) 50vw, 100vw",
+  className = "",
+}: FramedImageProps) {
+  return (
+    <figure
+      className={`bg-surface-mat border-outline-variant border p-4 ${className}`}
+    >
+      <div
+        className={`bg-surface-container relative w-full overflow-hidden ${ASPECTS[aspect]}`}
+      >
+        <Image src={src} alt={alt} fill sizes={sizes} className="object-cover" />
+      </div>
+      {caption && <figcaption className="pt-4">{caption}</figcaption>}
+    </figure>
+  );
+}
