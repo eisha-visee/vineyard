@@ -1,7 +1,7 @@
 export function Logo() {
   return (
     <a
-      href="#top"
+      href="/"
       className="focus-visible:outline-primary flex items-center gap-4 focus-visible:outline-2"
     >
       <svg

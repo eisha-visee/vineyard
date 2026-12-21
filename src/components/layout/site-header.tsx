@@ -28,7 +28,7 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-4">
           <Button
-            href="#plan-your-visit"
+            href="/#plan-your-visit"
             variant="outline"
             compact
             className="hidden sm:inline-flex"
@@ -54,7 +54,7 @@ export function SiteHeader() {
           className="border-outline-variant bg-surface border-t px-5 py-6 lg:hidden"
         >
           <nav aria-label="Mobile" className="flex flex-col gap-4">
-            {[...NAV_LINKS, { label: "Plan Your Visit", href: "#plan-your-visit" }].map(
+            {[...NAV_LINKS, { label: "Plan Your Visit", href: "/#plan-your-visit" }].map(
               (link) => (
                 <a
                   key={link.href}
