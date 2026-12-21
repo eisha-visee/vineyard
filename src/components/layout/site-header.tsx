@@ -1,24 +1,46 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Logo } from "@/components/layout/logo";
 import { NAV_LINKS } from "@/components/home/content";
 
+const SCROLL_THRESHOLD = 24;
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > SCROLL_THRESHOLD);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const solid = scrolled || open;
 
   return (
-    <header className="bg-surface border-outline-variant sticky top-0 z-30 border-b">
+    <header
+      className={`fixed inset-x-0 top-0 z-30 border-b transition-colors duration-300 ${
+        solid
+          ? "bg-surface border-outline-variant"
+          : "border-transparent bg-transparent"
+      }`}
+    >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-8">
-        <Logo />
+        <Logo light={!solid} />
 
         <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="font-body text-label-sm text-on-surface hover:text-tertiary font-bold uppercase transition-colors duration-200"
+              className={`font-body text-label-sm font-bold uppercase transition-colors duration-200 ${
+                solid
+                  ? "text-on-surface hover:text-tertiary"
+                  : "text-on-primary hover:text-on-primary/70"
+              }`}
             >
               {link.label}
             </a>
@@ -32,7 +54,11 @@ export function SiteHeader() {
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((v) => !v)}
-            className="border-outline-variant text-on-surface hover:border-primary hover:text-primary inline-flex size-11 items-center justify-center rounded-full border transition-colors duration-200 lg:hidden"
+            className={`inline-flex size-11 items-center justify-center rounded-full border transition-colors duration-200 lg:hidden ${
+              solid
+                ? "border-outline-variant text-on-surface hover:border-primary hover:text-primary"
+                : "border-on-primary/50 text-on-primary hover:border-on-primary"
+            }`}
           >
             {open ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>

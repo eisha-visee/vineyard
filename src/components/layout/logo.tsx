@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export function Logo() {
+export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link
       href="/"
@@ -12,7 +12,7 @@ export function Logo() {
         viewBox="0 0 36 36"
         fill="none"
         aria-hidden="true"
-        className="text-primary shrink-0"
+        className={`shrink-0 transition-colors duration-300 ${light ? "text-on-primary" : "text-primary"}`}
       >
         <circle cx="18" cy="18" r="16.5" stroke="currentColor" strokeWidth="1.2" />
         <path d="M18 27C18 20 18 14 18 9" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
@@ -22,10 +22,14 @@ export function Logo() {
         <circle cx="22" cy="21.5" r="1.5" fill="currentColor" />
       </svg>
       <span className="flex flex-col">
-        <span className="font-display text-title-lg text-on-surface leading-none">
+        <span
+          className={`font-display text-title-lg leading-none transition-colors duration-300 ${light ? "text-on-primary" : "text-on-surface"}`}
+        >
           Lost Acres
         </span>
-        <span className="font-body text-label-sm text-on-surface-variant mt-1 font-bold uppercase">
+        <span
+          className={`font-body text-label-sm mt-1 font-bold uppercase transition-colors duration-300 ${light ? "text-on-primary/80" : "text-on-surface-variant"}`}
+        >
           Vineyard + Mercato
         </span>
       </span>
