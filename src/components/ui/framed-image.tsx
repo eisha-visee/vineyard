@@ -8,6 +8,7 @@ type FramedImageProps = {
   caption?: ReactNode;
   sizes?: string;
   className?: string;
+  imageClassName?: string;
 };
 
 const ASPECTS = {
@@ -22,6 +23,7 @@ export function FramedImage({
   caption,
   sizes = "(min-width: 1024px) 50vw, 100vw",
   className = "",
+  imageClassName = "",
 }: FramedImageProps) {
   return (
     <figure
@@ -30,7 +32,13 @@ export function FramedImage({
       <div
         className={`bg-surface-container relative w-full overflow-hidden ${ASPECTS[aspect]}`}
       >
-        <Image src={src} alt={alt} fill sizes={sizes} className="object-cover" />
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          sizes={sizes}
+          className={`object-cover ${imageClassName}`}
+        />
       </div>
       {caption && <figcaption className="pt-4">{caption}</figcaption>}
     </figure>

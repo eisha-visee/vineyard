@@ -7,6 +7,7 @@ type ExperienceProps = {
   id: string;
   image: string;
   alt: string;
+  imageClassName?: string;
   eyebrow: string;
   eyebrowClass: string;
   title: string;
@@ -18,6 +19,7 @@ function Experience({
   id,
   image,
   alt,
+  imageClassName,
   eyebrow,
   eyebrowClass,
   title,
@@ -27,7 +29,11 @@ function Experience({
   return (
     <article id={id} className="flex flex-col justify-between gap-6">
       <div className="flex flex-col gap-6">
-        <FramedImage src={image} alt={alt} />
+        <FramedImage
+          src={image}
+          alt={alt}
+          imageClassName={imageClassName}
+        />
         <div className="flex flex-col gap-2">
           <Eyebrow className={eyebrowClass}>{eyebrow}</Eyebrow>
           <h3 className="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface">
@@ -57,8 +63,9 @@ export function Explore() {
         <div className="grid grid-cols-1 items-stretch gap-12 lg:grid-cols-2">
           <Experience
             id="vineyard-mercato"
-            image="/images/home/vineyard-mercato.png"
-            alt="Mediterranean-inspired tasting table with glasses of wine, artisan cheeses, olives, and olive oil"
+            image="/images/home/vineyard-owners.jpg"
+            alt="A couple sharing wine among the autumn vineyard rows at Lost Acres"
+            imageClassName="object-[center_32%]"
             eyebrow="Sip, shop & savor."
             eyebrowClass="text-tertiary"
             title="Vineyard + Mercato"
