@@ -63,6 +63,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 88px;
+  overflow-anchor: none;
 }
 
 body {
