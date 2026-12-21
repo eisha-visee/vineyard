@@ -1,7 +1,9 @@
+import Link from "next/link";
+
 export function Logo() {
   return (
-    <a
-      href="#top"
+    <Link
+      href="/"
       className="focus-visible:outline-primary flex items-center gap-4 focus-visible:outline-2"
     >
       <svg
@@ -27,6 +29,6 @@ export function Logo() {
           Vineyard + Mercato
         </span>
       </span>
-    </a>
+    </Link>
   );
 }

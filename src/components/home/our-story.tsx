@@ -49,7 +49,7 @@ export function OurStory() {
             </p>
           </div>
           <div className="pt-2">
-            <Button href="#our-story-page" variant="outline">
+            <Button href="/our-story" variant="outline">
               Get to Know Us
             </Button>
           </div>

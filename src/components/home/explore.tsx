@@ -63,7 +63,7 @@ export function Explore() {
             eyebrowClass="text-tertiary"
             title="Vineyard + Mercato"
             cta={
-              <Button href="#vineyard-mercato-page">
+              <Button href="/vineyard-mercato">
                 Explore Vineyard + Mercato
               </Button>
             }
@@ -83,7 +83,7 @@ export function Explore() {
             eyebrowClass="text-secondary"
             title="Flower Farm"
             cta={
-              <Button href="#flower-farm-page" variant="secondary" withArrow>
+              <Button href="/flower-farm" variant="secondary" withArrow>
                 Explore the Flower Farm
               </Button>
             }

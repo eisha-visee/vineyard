@@ -1,8 +1,8 @@
 export const NAV_LINKS = [
-  { label: "Vineyard + Mercato", href: "#vineyard-mercato" },
-  { label: "Flower Farm", href: "#flower-farm" },
-  { label: "Our Story", href: "#our-story" },
-  { label: "In Season", href: "#whats-in-season" },
+  { label: "Vineyard + Mercato", href: "/vineyard-mercato" },
+  { label: "Flower Farm", href: "/flower-farm" },
+  { label: "Our Story", href: "/our-story" },
+  { label: "In Season", href: "/#whats-in-season" },
 ] as const;
 
 export const SEASONAL_OFFERINGS = [
@@ -63,8 +63,8 @@ export const VISIT_DETAILS = [
 ] as const;
 
 export const FOOTER_LINKS = [
-  { label: "Vineyard + Mercato", href: "#vineyard-mercato" },
-  { label: "Flower Farm", href: "#flower-farm" },
-  { label: "Our Story", href: "#our-story" },
-  { label: "Visit", href: "#plan-your-visit" },
+  { label: "Vineyard + Mercato", href: "/vineyard-mercato" },
+  { label: "Flower Farm", href: "/flower-farm" },
+  { label: "Our Story", href: "/our-story" },
+  { label: "Visit", href: "/#plan-your-visit" },
 ] as const;
