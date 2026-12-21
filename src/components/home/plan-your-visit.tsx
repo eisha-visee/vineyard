@@ -27,7 +27,7 @@ export function PlanYourVisit() {
             blooms, specialty foods and time well spent.
           </p>
           <div className="pt-2">
-            <Button href="#visit-page">Plan Your Visit</Button>
+            <Button href="/visit">Plan Your Visit</Button>
           </div>
         </div>
 
