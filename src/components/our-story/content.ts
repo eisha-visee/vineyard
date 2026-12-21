@@ -46,9 +46,10 @@ export const STORY_SECTIONS = [
     ],
     textClass: "text-on-surface-variant",
     image: {
-      src: "/images/home/dahlias.png",
-      alt: "Freshly harvested coral, blush, and deep red dahlias from Blooms of Lost Acres",
-      aspect: "4/3",
+      src: "/images/our-story/dahlia-harvest.webp",
+      alt: "A fresh bouquet of dahlias held in the field during golden hour",
+      aspect: "3/4",
+      mobileAspect: "4/5",
       captionLeft: "Seasonal Harvest \u00b7 Dahlias",
       captionRight: "Blooms of Lost Acres",
     },

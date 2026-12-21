@@ -5,6 +5,7 @@ type FramedImageProps = {
   src: string;
   alt: string;
   aspect?: "4/3" | "3/4" | "3/2";
+  mobileAspect?: "4/5";
   caption?: ReactNode;
   sizes?: string;
   className?: string;
@@ -21,17 +22,22 @@ export function FramedImage({
   src,
   alt,
   aspect = "4/3",
+  mobileAspect,
   caption,
   sizes = "(min-width: 1024px) 50vw, 100vw",
   className = "",
   imageClassName = "",
 }: FramedImageProps) {
+  const aspectClassName = mobileAspect
+    ? "aspect-[4/5] md:aspect-[3/4]"
+    : ASPECTS[aspect];
+
   return (
     <figure
       className={`bg-surface-mat border-outline-variant border p-4 ${className}`}
     >
       <div
-        className={`bg-surface-container relative w-full overflow-hidden ${ASPECTS[aspect]}`}
+        className={`bg-surface-container relative w-full overflow-hidden ${aspectClassName}`}
       >
         <Image
           src={src}
