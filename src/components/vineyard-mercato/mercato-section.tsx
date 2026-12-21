@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Leaf, Utensils, Wheat, Store, Gift } from "lucide-react";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { FramedImage } from "@/components/ui/framed-image";

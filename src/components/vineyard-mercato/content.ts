@@ -79,7 +79,7 @@ export const FLOWER_FARM = {
   description:
     "Just beyond the vineyard, another little piece of our story awaits. Explore our seasonal Pick-Your-Own tulip and dahlia fields, discover our locally grown blooms and experience the beauty of the changing seasons at our flower farm.",
   signoff: "Two experiences. One beautiful place to spend the day.",
-  cta: { label: "Explore the Flower Farm", href: "/#flower-farm" },
+  cta: { label: "Explore the Flower Farm", href: "/flower-farm" },
   images: [
     {
       src: "/images/home/dahlias.png",

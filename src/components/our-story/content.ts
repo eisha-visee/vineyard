@@ -55,7 +55,7 @@ export const STORY_SECTIONS = [
     imageSide: "right",
     cta: {
       label: "Explore the Flower Farm",
-      href: "/#flower-farm",
+      href: "/flower-farm",
       variant: "secondary",
       withArrow: true,
     },
