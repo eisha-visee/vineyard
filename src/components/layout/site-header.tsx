@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/layout/logo";
 import { NAV_LINKS } from "@/components/home/content";
 
@@ -27,16 +26,6 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <div className="hidden sm:flex">
-            <Button
-              href="/#plan-your-visit"
-              variant="outline"
-              compact
-              className="whitespace-nowrap"
-            >
-              Plan Your Visit
-            </Button>
-          </div>
           <button
             type="button"
             aria-label="Toggle navigation menu"
@@ -56,18 +45,16 @@ export function SiteHeader() {
           className="border-outline-variant bg-surface border-t px-5 py-6 lg:hidden"
         >
           <nav aria-label="Mobile" className="flex flex-col gap-4">
-            {[...NAV_LINKS, { label: "Plan Your Visit", href: "/#plan-your-visit" }].map(
-              (link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  className="font-body text-label-lg text-on-surface py-1 font-bold uppercase"
-                >
-                  {link.label}
-                </a>
-              ),
-            )}
+            {NAV_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="font-body text-label-lg text-on-surface py-1 font-bold uppercase"
+              >
+                {link.label}
+              </a>
+            ))}
           </nav>
         </div>
       )}
