@@ -1,7 +1,13 @@
 import { ChevronDown } from "lucide-react";
 import { Eyebrow } from "@/components/ui/eyebrow";
 
-const FAQS = [
+interface Faq {
+  question: string;
+  answer: string;
+  link?: boolean;
+}
+
+const FAQS: readonly Faq[] = [
   {
     question: "Do I need a reservation?",
     answer: "Walk-ins are always welcome at the Vineyard + Mercato during regular hours; groups of 6 or more are invited to call ahead. Pick-Your-Own flower farm sessions may require advance tickets depending on the season.",
@@ -35,7 +41,7 @@ const FAQS = [
     answer: "Our blooms follow the natural rhythm of the seasons. We regularly share field conditions, opening announcements and seasonal updates on social media.",
     link: true,
   },
-] as const;
+];
 
 export function VisitFaq() {
   return (
