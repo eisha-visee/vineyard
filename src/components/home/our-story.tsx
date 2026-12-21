@@ -11,14 +11,14 @@ export function OurStory() {
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 md:px-8 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <FramedImage
-            src="/images/home/our-story.png"
-            alt="Gabby standing among rows of blooming tulips at Lost Acres"
-            aspect="3/4"
+            src="/images/home/our-story-owners.jpg"
+            alt="Gabby and Joe standing beside the Blooms of Lost Acres Pick-Your-Own Flower Farm sign"
+            aspect="3/2"
             sizes="(min-width: 1024px) 40vw, 100vw"
             caption={
               <span className="flex items-center justify-between gap-2">
                 <span className="font-body text-label-sm text-on-surface-variant font-bold uppercase">
-                  Gabby in the Tulip Rows
+                  Gabby & Joe at Blooms of Lost Acres
                 </span>
                 <span className="font-body text-body-sm text-on-surface-variant">
                   North Granby, CT
