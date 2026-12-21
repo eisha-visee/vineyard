@@ -61,8 +61,19 @@ export function StorySplit({ section }: { section: StorySectionData }) {
         >
           <Eyebrow className={section.eyebrowClass}>{section.eyebrow}</Eyebrow>
           <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
-            {section.titleStart}
-            <em className="italic">{section.titleEmphasis}</em>
+            {section.id === "new-chapter" ? (
+              <>
+                <span className="block md:whitespace-nowrap">
+                  {section.titleStart.trim()}
+                </span>
+                <em className="block italic">{section.titleEmphasis}</em>
+              </>
+            ) : (
+              <>
+                {section.titleStart}
+                <em className="italic">{section.titleEmphasis}</em>
+              </>
+            )}
           </h2>
           <div className="flex max-w-prose flex-col gap-4">
             {section.paragraphs.map((text) => (
