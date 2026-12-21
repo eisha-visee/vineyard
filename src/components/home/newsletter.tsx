@@ -34,7 +34,7 @@ export function Newsletter() {
         </p>
         <p className="font-body text-body-lg text-pretty">
           I&apos;d love to keep you in the loop.{" "}
-          <em className="font-display text-title-lg ml-1 italic">
+          <em className="font-script text-headline-md ml-1 not-italic">
             With love, Gabby
           </em>
         </p>
