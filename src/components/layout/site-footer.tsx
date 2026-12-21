@@ -1,13 +1,19 @@
+import Image from "next/image";
 import { FOOTER_LINKS } from "@/components/home/content";
 
 export function SiteFooter() {
   return (
     <footer className="bg-on-surface text-surface border-primary border-t py-12">
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-5 md:flex-row md:items-center md:px-8">
-        <div className="flex flex-col gap-1">
-          <span className="font-display text-title-lg">
-            Lost Acres Vineyard + Mercato
-          </span>
+        <div className="flex flex-col gap-4">
+          <Image
+            src="/images/brand/logo-light.png"
+            alt="Lost Acres Vineyard + Mercato"
+            width={5597}
+            height={2102}
+            sizes="160px"
+            className="h-16 w-auto"
+          />
           <span className="font-body text-body-sm text-outline">
             80 Lost Acres Road, North Granby, CT 06060 · 860.324.9481
           </span>
