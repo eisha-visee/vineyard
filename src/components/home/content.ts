@@ -1,5 +1,6 @@
 export const NAV_LINKS = [
   { label: "Vineyard + Mercato", href: "/vineyard-mercato" },
+  { label: "Shop", href: "/shop" },
   { label: "Flower Farm", href: "/flower-farm" },
   { label: "Our Story", href: "/our-story" },
   { label: "Visit", href: "/visit" },
@@ -65,6 +66,7 @@ export const VISIT_DETAILS = [
 
 export const FOOTER_LINKS = [
   { label: "Vineyard + Mercato", href: "/vineyard-mercato" },
+  { label: "Shop", href: "/shop" },
   { label: "Flower Farm", href: "/flower-farm" },
   { label: "Our Story", href: "/our-story" },
   { label: "Visit", href: "/visit" },
