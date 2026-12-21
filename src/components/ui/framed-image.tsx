@@ -6,6 +6,7 @@ type FramedImageProps = {
   alt: string;
   aspect?: "4/3" | "3/4" | "3/2";
   mobileAspect?: "4/5";
+  unoptimized?: boolean;
   caption?: ReactNode;
   sizes?: string;
   className?: string;
@@ -23,6 +24,7 @@ export function FramedImage({
   alt,
   aspect = "4/3",
   mobileAspect,
+  unoptimized = false,
   caption,
   sizes = "(min-width: 1024px) 50vw, 100vw",
   className = "",
@@ -44,6 +46,7 @@ export function FramedImage({
           alt={alt}
           fill
           sizes={sizes}
+          unoptimized={unoptimized}
           className={`object-cover ${imageClassName}`}
         />
       </div>

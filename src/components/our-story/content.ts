@@ -76,11 +76,12 @@ export const STORY_SECTIONS = [
     ],
     textClass: "text-on-surface-sage",
     image: {
-      src: "/images/our-story/mercato-table.png",
-      alt: "Mediterranean-inspired Mercato tasting table with estate wines, olive oil, and artisan provisions",
-      aspect: "4/3",
-      captionLeft: "Italian & Greek Roots \u00b7 The Mercato",
-      captionRight: "Beginning 2027",
+      src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_9179-iVLmAfzP6UoGmNO5jyX3er6vFyOEaC.jpg",
+      alt: "Four family members standing together among oak wine barrels in the Lost Acres cellar",
+      aspect: "3/2",
+      unoptimized: true,
+      captionLeft: "Family & Heritage \u00b7 The Cellar",
+      captionRight: "Lost Acres Vineyard",
     },
     imageSide: "left",
     cta: {

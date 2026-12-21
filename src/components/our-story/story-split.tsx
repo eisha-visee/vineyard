@@ -7,8 +7,7 @@ type StorySectionData = (typeof STORY_SECTIONS)[number];
 
 export function StorySplit({ section }: { section: StorySectionData }) {
   const imageFirst = section.imageSide === "left";
-  const wide =
-    section.image.aspect === "4/3" || section.image.aspect === "3/2";
+  const wide = section.image.aspect === "3/2";
   const cta = "cta" in section ? section.cta : undefined;
 
   return (
@@ -26,6 +25,11 @@ export function StorySplit({ section }: { section: StorySectionData }) {
             src={section.image.src}
             alt={section.image.alt}
             aspect={section.image.aspect}
+            unoptimized={
+              "unoptimized" in section.image
+                ? section.image.unoptimized
+                : undefined
+            }
             mobileAspect={
               "mobileAspect" in section.image
                 ? section.image.mobileAspect
