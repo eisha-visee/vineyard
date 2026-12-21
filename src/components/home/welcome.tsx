@@ -6,9 +6,9 @@ export function Welcome() {
       id="welcome"
       className="bg-surface-sage border-outline-variant border-y py-16 md:py-24"
     >
-      <div className="mx-auto flex max-w-3xl flex-col items-center gap-6 px-5 text-center md:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-5 text-center md:px-8">
         <Eyebrow>Welcome to Lost Acres</Eyebrow>
-        <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+        <h2 className="font-display text-display-lg-mobile md:text-[clamp(1.5rem,4.2vw,3.5rem)] md:whitespace-nowrap text-on-surface text-balance">
           A place to <em className="italic">wander.</em> To{" "}
           <em className="italic">gather.</em> To <em className="italic">savor.</em>{" "}
           To <em className="italic">linger.</em>
