@@ -27,14 +27,16 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <Button
-            href="/#plan-your-visit"
-            variant="outline"
-            compact
-            className="hidden sm:inline-flex"
-          >
-            Plan Your Visit
-          </Button>
+          <div className="hidden sm:flex">
+            <Button
+              href="/#plan-your-visit"
+              variant="outline"
+              compact
+              className="whitespace-nowrap"
+            >
+              Plan Your Visit
+            </Button>
+          </div>
           <button
             type="button"
             aria-label="Toggle navigation menu"
