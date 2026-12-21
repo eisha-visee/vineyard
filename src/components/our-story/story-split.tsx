@@ -26,6 +26,16 @@ export function StorySplit({ section }: { section: StorySectionData }) {
             src={section.image.src}
             alt={section.image.alt}
             aspect={section.image.aspect}
+            mobileAspect={
+              "mobileAspect" in section.image
+                ? section.image.mobileAspect
+                : undefined
+            }
+            imageClassName={
+              "mobileAspect" in section.image
+                ? "object-[50%_30%] md:object-center"
+                : undefined
+            }
             sizes={
               wide
                 ? "(min-width: 1024px) 50vw, 100vw"
