@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 type FramedImageProps = {
   src: string;
   alt: string;
-  aspect?: "4/3" | "3/4";
+  aspect?: "4/3" | "3/4" | "3/2";
   caption?: ReactNode;
   sizes?: string;
   className?: string;
@@ -14,6 +14,7 @@ type FramedImageProps = {
 const ASPECTS = {
   "4/3": "aspect-[4/3]",
   "3/4": "aspect-[3/4]",
+  "3/2": "aspect-[3/2]",
 } as const;
 
 export function FramedImage({
