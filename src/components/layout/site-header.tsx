@@ -1,13 +1,20 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Logo } from "@/components/layout/logo";
 import { NAV_LINKS } from "@/components/home/content";
 
 const SCROLL_THRESHOLD = 24;
 
+function isActive(pathname: string, href: string) {
+  if (href.includes("#")) return false;
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
 export function SiteHeader() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -32,19 +39,27 @@ export function SiteHeader() {
         <Logo light={!solid} />
 
         <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className={`font-body text-label-sm font-bold uppercase transition-colors duration-200 ${
-                solid
-                  ? "text-on-surface hover:text-tertiary"
-                  : "text-on-primary hover:text-on-primary/70"
-              }`}
-            >
-              {link.label}
-            </a>
-          ))}
+          {NAV_LINKS.map((link) => {
+            const active = isActive(pathname, link.href);
+            return (
+              <a
+                key={link.href}
+                href={link.href}
+                aria-current={active ? "page" : undefined}
+                className={`font-body text-label-sm border-b-2 py-1 font-bold uppercase transition-colors duration-200 ${
+                  active
+                    ? solid
+                      ? "border-tertiary text-on-surface"
+                      : "border-on-primary text-on-primary"
+                    : solid
+                      ? "text-on-surface hover:text-tertiary border-transparent"
+                      : "text-on-primary hover:text-on-primary/70 border-transparent"
+                }`}
+              >
+                {link.label}
+              </a>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-4">
@@ -70,17 +85,23 @@ export function SiteHeader() {
           id="mobile-nav"
           className="border-outline-variant bg-surface border-t px-5 py-6 lg:hidden"
         >
-          <nav aria-label="Mobile" className="flex flex-col gap-4">
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={() => setOpen(false)}
-                className="font-body text-label-lg text-on-surface py-1 font-bold uppercase"
-              >
-                {link.label}
-              </a>
-            ))}
+          <nav aria-label="Mobile" className="flex flex-col items-start gap-4">
+            {NAV_LINKS.map((link) => {
+              const active = isActive(pathname, link.href);
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  aria-current={active ? "page" : undefined}
+                  onClick={() => setOpen(false)}
+                  className={`font-body text-label-lg text-on-surface border-b-2 py-1 font-bold uppercase ${
+                    active ? "border-tertiary" : "border-transparent"
+                  }`}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
           </nav>
         </div>
       )}
