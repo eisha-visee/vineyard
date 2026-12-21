@@ -5,14 +5,14 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 
 export function Hero() {
   return (
-    <section className="bg-on-surface relative flex min-h-[78vh] items-center overflow-hidden py-24">
+    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
       <Image
         src="/images/home/hero-tulips.webp"
         alt="Rows of pink and red tulips in raised wooden beds beneath tall trees at Lost Acres in North Granby, Connecticut"
         fill
         priority
         sizes="100vw"
-        className="object-cover object-bottom"
+        className="object-cover object-[center_58%] md:object-[center_64%]"
       />
       <div
         aria-hidden="true"
