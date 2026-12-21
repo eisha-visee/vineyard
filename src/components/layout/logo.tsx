@@ -9,6 +9,7 @@ export function Logo({ light = false }: { light?: boolean }) {
     <Link
       href="/"
       aria-label="Lost Acres Vineyard + Mercato, home"
+      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       className="focus-visible:outline-primary relative block h-12 aspect-[5597/2102] focus-visible:outline-2 md:h-14"
     >
       <Image
