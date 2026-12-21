@@ -4,8 +4,8 @@ export const STORY_HERO = {
   titleEmphasis: "just the blooms.",
   subtitle:
     "A story of family, heritage and a little piece of the Mediterranean in the hills of Connecticut.",
-  image: "/images/our-story/story-hero.png",
-  alt: "Long rustic wooden table set beside the vineyard at golden hour with wine, dahlias, and olive oil",
+  image: "/images/our-story/story-hero-barn.jpg",
+  alt: "Gabby and Joe standing on the lawn in front of the red vineyard barn and deck at Lost Acres",
 } as const;
 
 export const STORY_SECTIONS = [
