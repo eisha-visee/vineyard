@@ -1,15 +1,27 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const LOGO_WIDTH = 5597;
 const LOGO_HEIGHT = 2102;
 
 export function Logo({ light = false }: { light?: boolean }) {
+  const pathname = usePathname();
+
+  function handleClick(event: React.MouseEvent<HTMLAnchorElement>) {
+    if (pathname !== "/") return;
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   return (
     <Link
       href="/"
+      scroll
       aria-label="Lost Acres Vineyard + Mercato, home"
-      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      onClick={handleClick}
       className="focus-visible:outline-primary relative block h-12 aspect-[5597/2102] focus-visible:outline-2 md:h-14"
     >
       <Image
