@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Eyebrow } from "@/components/ui/eyebrow";
 
@@ -20,7 +21,8 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-8">
         <div className="flex max-w-2xl flex-col items-start gap-6">
-          <Eyebrow className="text-primary-container">
+          <Eyebrow className="text-primary-container inline-flex items-center gap-2">
+            <MapPin className="size-4 shrink-0" aria-hidden="true" />
             North Granby, Connecticut
           </Eyebrow>
           <h1 className="font-display text-display-xl-mobile md:text-display-xl text-surface text-balance">
