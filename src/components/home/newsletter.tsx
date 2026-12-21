@@ -17,9 +17,12 @@ export function Newsletter() {
   return (
     <section
       id="newsletter"
-      className="bg-primary text-on-primary py-16 md:py-24"
+      className="bg-primary text-on-primary relative isolate overflow-hidden bg-cover bg-center py-16 before:absolute before:inset-0 before:z-0 before:bg-primary/80 before:content-[''] md:py-24"
+      style={{
+        backgroundImage: "url('/images/home/newsletter-dahlias.webp')",
+      }}
     >
-      <div className="mx-auto flex max-w-2xl flex-col items-center gap-6 px-5 text-center md:px-8">
+      <div className="relative z-10 mx-auto flex max-w-2xl flex-col items-center gap-6 px-5 text-center md:px-8">
         <Eyebrow className="text-primary-container">Newsletter</Eyebrow>
         <h2 className="font-display text-display-lg-mobile md:text-display-lg text-balance">
           A little news from <em className="italic">Lost Acres.</em>
