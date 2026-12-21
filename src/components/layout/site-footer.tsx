@@ -12,7 +12,7 @@ export function SiteFooter() {
             width={5597}
             height={2102}
             sizes="160px"
-            className="h-16 w-auto"
+            className="h-16 w-auto max-w-none self-start object-contain"
           />
           <span className="font-body text-body-sm text-outline">
             80 Lost Acres Road, North Granby, CT 06060 · 860.324.9481
