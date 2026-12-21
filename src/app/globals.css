@@ -1,45 +1,47 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #4e1e28;
-  --color-on-primary: #fffbff;
-  --color-primary-container: #ffecee;
-  --color-secondary: #394c36;
-  --color-on-secondary: #ffffff;
-  --color-tertiary: #994626;
-  --color-terracotta-accent: #b85d3b;
-  --color-surface: #f7f4ee;
-  --color-on-surface: #370c16;
-  --color-on-surface-variant: #524345;
-  --color-surface-container: #f3f0ea;
-  --color-surface-sage: #ebefe7;
-  --color-on-surface-sage: #233521;
-  --color-surface-mat: #fefcf9;
-  --color-outline: #c9c6c1;
-  --color-outline-variant: #e5e2dc;
-  --color-success: #233521;
+  /* Brand kit palette: #f5f0e5 cream, #1c1b18 ink, #c8ceb5 sage, #596047 olive, #b96346 terracotta, #632f35 burgundy */
+  --color-primary: #632f35;
+  --color-on-primary: #f5f0e5;
+  --color-primary-container: #f1e7dc;
+  --color-secondary: #596047;
+  --color-on-secondary: #f5f0e5;
+  --color-tertiary: #8a3f26;
+  --color-terracotta-accent: #b96346;
+  --color-surface: #f5f0e5;
+  --color-on-surface: #1c1b18;
+  --color-on-surface-variant: #4a4640;
+  --color-surface-container: #ece6d8;
+  --color-surface-sage: #c8ceb5;
+  --color-on-surface-sage: #1c1b18;
+  --color-surface-mat: #faf7f0;
+  --color-outline: #b9b3a4;
+  --color-outline-variant: #dcd5c4;
+  --color-success: #596047;
   --color-error: #ba1a1a;
 
-  --font-display: var(--font-instrument-serif), Georgia, serif;
-  --font-body: var(--font-lato), system-ui, sans-serif;
+  --font-display: var(--font-bodoni-moda), "Bodoni 72", Didot, Georgia, serif;
+  --font-script: var(--font-allura), "Snell Roundhand", cursive;
+  --font-body: var(--font-montserrat), system-ui, sans-serif;
 
   --radius-sm: 4px;
   --radius-md: 8px;
 
-  --text-display-xl: 72px;
-  --text-display-xl--line-height: 76px;
+  --text-display-xl: 68px;
+  --text-display-xl--line-height: 74px;
   --text-display-xl--letter-spacing: -0.02em;
-  --text-display-xl-mobile: 40px;
-  --text-display-xl-mobile--line-height: 44px;
-  --text-display-lg: 56px;
-  --text-display-lg--line-height: 60px;
+  --text-display-xl-mobile: 36px;
+  --text-display-xl-mobile--line-height: 42px;
+  --text-display-lg: 50px;
+  --text-display-lg--line-height: 58px;
   --text-display-lg--letter-spacing: -0.015em;
-  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile: 30px;
   --text-display-lg-mobile--line-height: 36px;
-  --text-headline-lg: 40px;
+  --text-headline-lg: 38px;
   --text-headline-lg--line-height: 46px;
-  --text-headline-lg-mobile: 28px;
-  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile: 27px;
+  --text-headline-lg-mobile--line-height: 34px;
   --text-headline-md: 32px;
   --text-headline-md--line-height: 38px;
   --text-title-lg: 26px;

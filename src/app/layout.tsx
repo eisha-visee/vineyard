@@ -1,19 +1,26 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Instrument_Serif, Lato } from "next/font/google";
+import { Allura, Bodoni_Moda, Montserrat } from "next/font/google";
 import "./globals.css";
 
-const instrumentSerif = Instrument_Serif({
-  variable: "--font-instrument-serif",
+// Bodoni Moda stands in for Bodoni FLF and Allura for Halimum, since neither brand font is on Google Fonts.
+const bodoniModa = Bodoni_Moda({
+  variable: "--font-bodoni-moda",
   subsets: ["latin"],
-  weight: "400",
+  weight: ["400", "500"],
   style: ["normal", "italic"],
 });
 
-const lato = Lato({
-  variable: "--font-lato",
+const allura = Allura({
+  variable: "--font-allura",
   subsets: ["latin"],
-  weight: ["400", "700"],
+  weight: "400",
+});
+
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
 });
 
 export const metadata: Metadata = {
@@ -23,14 +30,14 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#F7F4EE",
+  themeColor: "#F5F0E5",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html
       lang="en"
-      className={`${instrumentSerif.variable} ${lato.variable} bg-surface`}
+      className={`${bodoniModa.variable} ${allura.variable} ${montserrat.variable} bg-surface`}
     >
       <body className="font-body flex min-h-screen flex-col">{children}</body>
     </html>
