@@ -84,8 +84,8 @@ export function Explore() {
 
           <Experience
             id="flower-farm"
-            image="/images/home/dahlias.png"
-            alt="Freshly cut coral, blush, cream, and deep burgundy dahlias at Lost Acres Flower Farm"
+            image="/images/home/flower-farm-overview.png"
+            alt="Wide springtime view of colorful flower beds, vineyard rows, and visitors at Lost Acres Flower Farm"
             eyebrow="A little Blooms Therapy."
             eyebrowClass="text-secondary"
             title="Flower Farm"
