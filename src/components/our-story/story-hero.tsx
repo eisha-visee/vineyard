@@ -4,7 +4,7 @@ import { STORY_HERO } from "@/components/our-story/content";
 
 export function StoryHero() {
   return (
-    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
+    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-start overflow-hidden pt-32 pb-24 md:pt-36">
       <Image
         src={STORY_HERO.image}
         alt={STORY_HERO.alt}
