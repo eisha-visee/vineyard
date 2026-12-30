@@ -52,7 +52,7 @@ export function SiteHeader() {
                       ? "border-tertiary text-on-surface"
                       : "border-on-primary text-on-primary"
                     : solid
-                      ? "text-on-surface hover:text-tertiary border-transparent"
+                      ? "text-on-surface hover:text-wine border-transparent"
                       : "text-on-primary hover:text-on-primary/70 border-transparent"
                 }`}
               >

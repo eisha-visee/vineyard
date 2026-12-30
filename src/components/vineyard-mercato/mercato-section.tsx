@@ -23,7 +23,7 @@ export function MercatoSection() {
             <ul className="grid grid-cols-1 gap-x-8 gap-y-2 border-outline-variant border-t pt-4 sm:grid-cols-2">
               {MERCATO.categories.map((category) => {
                 const Icon = ICONS[category.icon];
-                return <li key={category.label} className="flex items-start gap-2 border-outline-variant border-b pb-2 font-body text-body-md text-on-surface-sage"><Icon aria-hidden="true" className="text-tertiary mt-1 size-4 shrink-0" /><span>{category.label}</span></li>;
+                return <li key={category.label} className="flex items-start gap-2 border-outline-variant border-b pb-2 font-body text-body-md text-on-surface-sage"><Icon aria-hidden="true" className="text-secondary mt-1 size-4 shrink-0" /><span>{category.label}</span></li>;
               })}
             </ul>
           </div>

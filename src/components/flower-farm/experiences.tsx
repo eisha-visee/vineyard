@@ -48,7 +48,7 @@ export function PickYourOwn({ offerings }: { offerings: FlowerOffering[] }) {
                 )}
               </div>
               <div className={`flex flex-col items-start gap-4 lg:col-span-6 ${index % 2 ? "lg:order-1" : ""}`}>
-                <Eyebrow className={index % 2 ? "text-secondary" : "text-tertiary"}>
+                <Eyebrow className="text-secondary">
                   {offering.data.eyebrow}
                 </Eyebrow>
                 <h3 className="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface">

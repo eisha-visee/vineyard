@@ -6,7 +6,7 @@ export function OurStory() {
   return (
     <section
       id="our-story"
-      className="bg-surface-sage border-outline-variant border-y py-16 md:py-24"
+      className="bg-surface-container border-outline-variant border-y py-16 md:py-24"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 md:px-8 lg:grid-cols-12">
         <div className="lg:col-span-5">

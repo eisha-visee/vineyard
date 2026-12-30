@@ -3,7 +3,7 @@ import { VISIT } from "@/components/vineyard-mercato/content";
 
 export function VisitSection() {
   return (
-    <section id="plan-your-visit" className="bg-primary text-on-primary py-16 md:py-24">
+    <section id="plan-your-visit" className="bg-secondary text-on-secondary py-16 md:py-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 md:px-8">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="flex max-w-2xl flex-col gap-4">

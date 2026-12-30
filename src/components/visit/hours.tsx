@@ -14,7 +14,7 @@ export function VisitHours() {
         <div className="border-outline-variant grid grid-cols-1 items-start gap-10 border-t pt-8 lg:grid-cols-2 lg:gap-12 lg:divide-x lg:divide-outline-variant">
           <article className="flex flex-col items-start gap-6 lg:pr-12">
             <div className="flex flex-col gap-2">
-              <span className="font-body text-label-sm text-tertiary font-bold uppercase">Sip &amp; Shop</span>
+              <span className="font-body text-label-sm text-secondary font-bold uppercase">Sip &amp; Shop</span>
               <h3 className="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface">Vineyard + Mercato</h3>
             </div>
             <dl className="border-outline-variant flex w-full flex-col gap-3 border-t pt-4">

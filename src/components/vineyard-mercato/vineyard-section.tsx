@@ -10,7 +10,7 @@ export function VineyardSection() {
     <section id="the-vineyard" className="bg-surface py-16 md:py-24">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-start gap-12 px-5 md:px-8 lg:grid-cols-12 lg:gap-12">
         <div className="flex flex-col items-start gap-6 lg:col-span-6">
-          <Eyebrow className="text-tertiary">{VINEYARD_INTRO.eyebrow}</Eyebrow>
+          <Eyebrow className="text-secondary">{VINEYARD_INTRO.eyebrow}</Eyebrow>
           <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
             {VINEYARD_INTRO.titleStart}<em className="italic">{VINEYARD_INTRO.titleEmphasis}</em>
           </h2>
@@ -25,7 +25,7 @@ export function VineyardSection() {
             return (
               <article key={offering.title} className="flex flex-col gap-2 py-8">
                 <div className="flex items-center gap-3">
-                  <Icon aria-hidden="true" className="text-primary size-5" />
+                  <Icon aria-hidden="true" className="text-secondary size-5" />
                   <h3 className="font-display text-title-lg text-on-surface">{offering.title}</h3>
                 </div>
                 <p className="font-body text-body-md text-on-surface-variant max-w-prose">{offering.description}</p>

@@ -9,7 +9,7 @@ export function InSeason() {
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 md:px-8">
         <div className="border-outline-variant grid grid-cols-1 items-end gap-6 border-b pb-6 lg:grid-cols-12">
           <div className="flex flex-col gap-2 lg:col-span-6">
-            <Eyebrow className="text-tertiary">Seasonal Happenings</Eyebrow>
+            <Eyebrow className="text-secondary">Seasonal Happenings</Eyebrow>
             <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
               Something to <em className="italic">look forward to.</em>
             </h2>

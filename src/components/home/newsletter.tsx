@@ -17,7 +17,7 @@ export function Newsletter() {
   return (
     <section
       id="newsletter"
-      className="bg-primary text-on-primary relative isolate overflow-hidden bg-cover bg-center py-16 before:absolute before:inset-0 before:z-0 before:bg-primary/80 before:content-[''] md:py-24"
+      className="bg-wine text-on-primary relative isolate overflow-hidden bg-cover bg-center py-16 before:absolute before:inset-0 before:z-0 before:bg-wine/80 before:content-[''] md:py-24"
       style={{
         backgroundImage: "url('/images/home/newsletter-dahlias.webp')",
       }}

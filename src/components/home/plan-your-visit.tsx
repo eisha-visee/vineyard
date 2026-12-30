@@ -4,8 +4,8 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 import { VISIT_DETAILS } from "@/components/home/content";
 
 const ICONS = {
-  location: { Icon: MapPin, className: "text-primary" },
-  wine: { Icon: Wine, className: "text-primary" },
+  location: { Icon: MapPin, className: "text-secondary" },
+  wine: { Icon: Wine, className: "text-secondary" },
   flower: { Icon: Flower2, className: "text-secondary" },
 } as const;
 
