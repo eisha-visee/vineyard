@@ -16,8 +16,8 @@ export function FlowerFarm() {
             <Button href={FLOWER_FARM.cta.href} variant="secondary" withArrow>{FLOWER_FARM.cta.label}</Button>
           </div>
         </div>
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-          {FLOWER_FARM.images.map((image) => <div key={image.src} className="bg-surface-mat border-outline-variant border p-4"><div className="relative aspect-[16/10] overflow-hidden"><Image src={image.src} alt={image.alt} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" /></div></div>)}
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          {FLOWER_FARM.images.map((image) => <div key={image.src} className="bg-surface-mat border-outline-variant border p-4"><div className="relative aspect-[4/5] overflow-hidden"><Image src={image.src} alt={image.alt} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" style={{ objectPosition: image.objectPosition }} /></div></div>)}
         </div>
       </div>
     </section>
