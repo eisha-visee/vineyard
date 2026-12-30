@@ -3,8 +3,8 @@ title: Spring Tulip Season
 kind: experience
 sortOrder: 1
 eyebrow: "Season: Spring"
-image: /images/home/tulip-csa.png
-imageAlt: Fresh tulips from the spring flower harvest
+image: /images/flower-farm/tulip-season.jpeg
+imageAlt: A woman in a Blooms of Lost Acres tee holding a bunch of fresh orange, pink and yellow tulips
 note: 2027 opening dates, ticketed admission, and included stems will be announced ahead of spring bloom.
 status: published
 ---
