@@ -27,8 +27,8 @@ export function VisitContact() {
           <div className="grid grid-cols-1 items-center gap-3 py-6 sm:grid-cols-12 sm:gap-4">
             <dt className="font-body text-label-sm text-secondary font-bold uppercase sm:col-span-4">Social Media</dt>
             <dd className="flex flex-wrap items-center gap-6 sm:col-span-8">
-              <a href="https://www.instagram.com/lostacresvineyard/" target="_blank" rel="noopener noreferrer" className="font-display text-title-lg text-on-surface underline underline-offset-4 hover:text-wine">Instagram</a>
-              <a href="https://www.facebook.com/lostacresvineyard/" target="_blank" rel="noopener noreferrer" className="font-display text-title-lg text-on-surface underline underline-offset-4 hover:text-wine">Facebook</a>
+              <a href="https://www.instagram.com/bloomsoflostacres" target="_blank" rel="noopener noreferrer" className="font-display text-title-lg text-on-surface underline underline-offset-4 hover:text-wine">Instagram</a>
+              <a href="https://www.facebook.com/Bloomsoflostacres" target="_blank" rel="noopener noreferrer" className="font-display text-title-lg text-on-surface underline underline-offset-4 hover:text-wine">Facebook</a>
             </dd>
           </div>
         </dl>
