@@ -4,7 +4,6 @@ export const NAV_LINKS = [
   { label: "Flower Farm", href: "/flower-farm" },
   { label: "Our Story", href: "/our-story" },
   { label: "Visit", href: "/visit" },
-  { label: "In Season", href: "/#whats-in-season" },
 ] as const;
 
 export const SEASONAL_OFFERINGS = [
