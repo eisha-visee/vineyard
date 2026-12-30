@@ -4,7 +4,7 @@ import { STORY_HERO } from "@/components/our-story/content";
 
 export function StoryHero() {
   return (
-    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-start overflow-hidden pt-28 pb-24 md:items-center md:py-24">
+    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-start overflow-hidden pt-28 pb-24 md:items-start md:pt-24 md:pb-24">
       <div className="absolute inset-x-0 top-[42%] bottom-0 md:inset-y-0 md:left-[30%]">
         <Image
           src={STORY_HERO.image}
@@ -12,7 +12,7 @@ export function StoryHero() {
           fill
           priority
           sizes="(min-width: 768px) 70vw, 100vw"
-          className="object-cover object-[60%_center] md:object-[68%_center]"
+          className="object-cover object-[60%_center] md:object-[50%_center]"
         />
       </div>
       <div
