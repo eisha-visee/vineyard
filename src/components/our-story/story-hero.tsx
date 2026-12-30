@@ -4,7 +4,7 @@ import { STORY_HERO } from "@/components/our-story/content";
 
 export function StoryHero() {
   return (
-    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-start overflow-hidden pt-28 pb-24 md:pt-24">
+    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
       <Image
         src={STORY_HERO.image}
         alt={STORY_HERO.alt}
@@ -13,10 +13,9 @@ export function StoryHero() {
         sizes="100vw"
         className="object-cover"
       />
-      <div aria-hidden="true" className="bg-on-surface/30 absolute inset-0" />
       <div
         aria-hidden="true"
-        className="from-on-surface/60 absolute inset-x-0 top-0 h-40 bg-gradient-to-b to-transparent"
+        className="from-on-surface/90 via-on-surface/65 to-on-surface/25 absolute inset-0 bg-gradient-to-r"
       />
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-8">
         <div className="flex max-w-2xl flex-col items-start gap-6">
