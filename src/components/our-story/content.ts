@@ -85,8 +85,8 @@ export const STORY_SECTIONS = [
     },
     imageSide: "left",
     cta: {
-      label: "Discover Vineyard + Mercato",
-      href: "/#vineyard-mercato",
+  label: "Discover Vineyard + Mercato",
+  href: "/vineyard-mercato",
       variant: "primary",
       withArrow: false,
     },
