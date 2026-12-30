@@ -46,7 +46,8 @@ export const MERCATO = {
   imageAlt:
     "Mediterranean-inspired Mercato shelves with olive oils, artisan cheeses, cured meats, and ceramic jars",
   categories: [
-    { icon: "olive", label: "Specialty olive oils and Mediterranean provisions" },
+    { icon: "olive", label: "Specialty olive oils" },
+    { icon: "provisions", label: "Mediterranean provisions" },
     { icon: "cheese", label: "Artisan cheeses and cured meats" },
     { icon: "bread", label: "Curated specialty foods" },
     { icon: "market", label: "Local and artisan goods" },
