@@ -30,15 +30,15 @@ export function ShopProductGrid({
   return (
     <section id="featured-products" className="bg-surface py-16 md:py-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-5 md:gap-12 md:px-8">
-        <div className="flex flex-col gap-6 border-b border-outline-variant pb-8 lg:flex-row lg:items-end lg:justify-between">
+        <div className="flex flex-col gap-6 border-b border-outline-variant pb-8 lg:items-stretch">
           <div className="flex max-w-xl flex-col items-start gap-4">
             <Eyebrow className="text-secondary">A few of our favorites</Eyebrow>
             <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
               Beautiful things for <em className="italic">beautiful moments.</em>
             </h2>
           </div>
-          <div className="flex flex-col gap-4 lg:items-end">
-            <div className="flex flex-wrap items-center gap-2" aria-label="Filter products">
+          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+            <div role="group" className="flex max-w-full flex-nowrap items-center gap-2 overflow-x-auto pb-1" aria-label="Filter products">
               {filters.map((item) => {
                 const active = filter === item.id;
                 return (
@@ -47,7 +47,7 @@ export function ShopProductGrid({
                     type="button"
                     aria-pressed={active}
                     onClick={() => setFilter(item.id)}
-                    className={`rounded-full border px-4 py-2 font-body text-label-sm font-bold uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
+                    className={`shrink-0 whitespace-nowrap rounded-full border px-4 py-2 font-body text-label-sm font-bold uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
                       active
                         ? "border-primary bg-primary text-on-primary"
                         : "border-outline-variant bg-surface text-on-surface hover:border-primary"
