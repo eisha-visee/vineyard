@@ -7,8 +7,8 @@ export function Hero() {
   return (
     <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
       <Image
-        src="/images/home/hero-misty-tulips.webp"
-        alt="Dewy red and pink tulip buds in a misty field at Lost Acres in North Granby, Connecticut"
+        src="/images/home/hero-family.jpg"
+        alt="The Lost Acres family walking together on the vineyard lawn beside the red barn"
         fill
         priority
         sizes="100vw"
