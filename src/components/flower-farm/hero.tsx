@@ -6,12 +6,13 @@ export function FlowerFarmHero() {
   return (
     <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
       <Image
-        src="/images/home/hero-tulips.webp"
-        alt="Rows of pink and red tulips in raised wooden beds beneath tall trees at Lost Acres Flower Farm"
+        src="/images/flower-farm/flower-farm-hero.jpeg"
+        alt="A woman standing among raised beds of red, orange and white dahlias at Lost Acres Flower Farm, with tall trees behind"
         fill
         priority
+        quality={100}
         sizes="100vw"
-        className="object-cover object-[center_58%] md:object-[center_64%]"
+        className="object-cover object-[65%_center]"
       />
       <div
         aria-hidden="true"
