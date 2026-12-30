@@ -82,16 +82,26 @@ export const FLOWER_FARM = {
   signoff: "Two experiences. One beautiful place to spend the day.",
   cta: { label: "Explore the Flower Farm", href: "/flower-farm" },
   images: [
-    {
-      src: "/images/home/dahlias.png",
-      alt: "Vibrant seasonal dahlias freshly picked at Lost Acres Flower Farm",
-    },
-    {
-      src: "/images/home/our-story.png",
-      alt: "Rows of pink tulips blooming at Lost Acres Flower Farm",
-    },
+  {
+  src: "/images/flower-farm/dahlia-bouquet.jpeg",
+  alt: "A hand holding a bouquet of freshly cut dahlias wrapped in kraft paper against a barn wood wall",
+  objectPosition: "50% 45%",
+  sizes: "(min-width: 768px) 34vw, 100vw",
+  },
+  {
+  src: "/images/flower-farm/tulip-beds.jpeg",
+  alt: "Raised beds of colorful tulips at the Lost Acres Flower Farm with the vineyard and red barn behind",
+  objectPosition: "58% 50%",
+  sizes: "(min-width: 768px) 76vw, 225vw",
+  },
+  {
+  src: "/images/flower-farm/tulip-bouquet.jpeg",
+  alt: "Hands holding a bunch of pink and coral tulips with their bulbs still attached",
+  objectPosition: "50% 40%",
+  sizes: "(min-width: 768px) 42vw, 125vw",
+  },
   ],
-} as const;
+  } as const;
 
 export const VISIT = {
   titleStart: "We\u2019ll save you a little time ",
