@@ -3,8 +3,8 @@ title: Spring Tulip CSA
 category: subscriptions
 sortOrder: 1
 eyebrow: Subscription · Spring
-image: /images/home/tulip-csa.png
-imageAlt: A kraft-wrapped bunch of spring tulips from Lost Acres
+image: /images/home/spring-tulip-csa.jpg
+imageAlt: A colorful bouquet of fresh spring tulips wrapped in kraft paper
 note: Farm pickup at 80 Lost Acres Road · Fridays and Saturdays
 price: 110
 status: published

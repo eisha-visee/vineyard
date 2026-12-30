@@ -13,8 +13,8 @@ export const SEASONAL_OFFERINGS = [
     title: "Spring Tulip CSA",
     description:
       "Weekly field-cut heirloom tulips harvested at peak bud and wrapped in kraft paper for your table.",
-    image: "/images/home/tulip-csa.png",
-    alt: "Kraft-wrapped bouquet of fresh spring tulips from the Lost Acres CSA",
+    image: "/images/home/spring-tulip-csa.jpg",
+    alt: "A colorful bouquet of fresh spring tulips wrapped in kraft paper",
     cta: "Reserve Tulip CSA",
     href: "#spring-tulip-csa",
   },
