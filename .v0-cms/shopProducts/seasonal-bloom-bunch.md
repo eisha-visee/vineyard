@@ -3,8 +3,8 @@ title: Seasonal Bloom Bunch
 category: bunches
 sortOrder: 4
 eyebrow: Fresh cut · Local
-image: /images/home/tulip-csa.png
-imageAlt: A fresh, hand-tied bunch of locally grown tulips
+image: /images/shop/seasonal-bloom-bunch.jpeg
+imageAlt: A hand holding a kraft-wrapped bunch of coral, red and white dahlias against barn wood
 note: Local pickup at Lost Acres Mercato · Harvested to order when in season
 price: 28
 status: published
