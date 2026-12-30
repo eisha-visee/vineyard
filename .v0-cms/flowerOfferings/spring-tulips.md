@@ -2,7 +2,7 @@
 title: Spring Tulip Season
 kind: experience
 sortOrder: 1
-eyebrow: Season · Spring
+eyebrow: "Season: Spring"
 image: /images/home/tulip-csa.png
 imageAlt: Fresh tulips from the spring flower harvest
 note: 2027 opening dates, ticketed admission, and included stems will be announced ahead of spring bloom.
