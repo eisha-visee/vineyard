@@ -13,8 +13,8 @@ export const SEASONAL_OFFERINGS = [
     title: "Spring Tulip CSA",
     description:
       "Weekly field-cut heirloom tulips harvested at peak bud and wrapped in kraft paper for your table.",
-    image: "/images/home/tulip-csa.png",
-    alt: "Kraft-wrapped bouquet of fresh spring tulips from the Lost Acres CSA",
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Spring%20Tulip%20CSA-aZAkDRB491ms4C2i36B1YADaFntbzQ.jpeg",
+    alt: "A colorful arrangement of freshly harvested spring tulips",
     cta: "Reserve Tulip CSA",
     href: "#spring-tulip-csa",
   },
@@ -24,8 +24,8 @@ export const SEASONAL_OFFERINGS = [
     title: "Pick-Your-Own Dahlia Season",
     description:
       "Wander the late-summer rows with snips in hand and compose your own vibrant seasonal arrangement.",
-    image: "/images/home/dahlias.png",
-    alt: "Deep burgundy dahlias arranged inside the whitewashed farm barn",
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PYO%20Dahlia%20Season-zzFjim6rIliUybrC3FqH2tdHteEB0c.jpeg",
+    alt: "A woman walks through colorful rows of dahlias at the flower farm",
     cta: "Explore PYO Dahlias",
     href: "#pyo-dahlia-season",
   },

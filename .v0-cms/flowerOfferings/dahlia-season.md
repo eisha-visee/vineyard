@@ -3,8 +3,8 @@ title: Dahlia Season
 kind: experience
 sortOrder: 2
 eyebrow: Season · Late Summer Into Fall
-image: /images/home/dahlias.png
-imageAlt: Deep burgundy dahlias in the whitewashed flower barn
+image: https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PYO%20Dahlia%20Season-zzFjim6rIliUybrC3FqH2tdHteEB0c.jpeg
+imageAlt: A woman walks through colorful rows of dahlias at the flower farm
 note: Late-summer opening dates, admission details, and additional stem pricing are shared seasonally.
 status: published
 ---
