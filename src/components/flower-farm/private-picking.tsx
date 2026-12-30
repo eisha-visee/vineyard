@@ -10,7 +10,7 @@ export function PrivatePicking({ offering }: { offering: FlowerOffering }) {
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 md:px-8 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-6">
           {offering.data.image && (
-            <figure className="bg-surface-mat border-outline-variant mx-auto w-full max-w-md border p-4 pb-6 lg:mx-0">
+            <figure className="bg-surface-mat border-outline-variant mx-auto w-full max-w-md border p-4 lg:mx-0">
               <div className="relative aspect-[2/3] overflow-hidden bg-surface-container">
                 <Image
                   src={offering.data.image}
@@ -20,9 +20,6 @@ export function PrivatePicking({ offering }: { offering: FlowerOffering }) {
                   className="object-contain"
                 />
               </div>
-              <figcaption className="font-body text-label-sm text-on-surface-variant pt-4 uppercase">
-                Private golden-hour gatherings · By inquiry
-              </figcaption>
             </figure>
           )}
         </div>
