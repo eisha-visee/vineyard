@@ -71,7 +71,7 @@ export function ShopProductGrid({
               <article key={product.slug} className="bg-surface-mat border-outline-variant flex h-full flex-col justify-between gap-6 border p-5 md:p-6">
                 <div className="flex flex-col gap-6">
                   {product.data.image && (
-                    <div className="bg-surface-container relative aspect-[16/10] overflow-hidden">
+                    <div className="bg-surface-container relative aspect-square overflow-hidden">
                       <Image
                         src={product.data.image}
                         alt={product.data.imageAlt || product.title}

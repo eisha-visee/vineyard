@@ -3,8 +3,8 @@ title: Bloom Bucks
 category: bloom-bucks
 sortOrder: 3
 eyebrow: Experience gift
-image: /images/home/dahlias.png
-imageAlt: Deep burgundy dahlias gathered at the Lost Acres barn
+image: /images/shop/bloom-bucks.png
+imageAlt: Bloom Bucks gift graphic with botanical line drawings and the Blooms of Lost Acres logo
 note: Digital delivery or farm pickup · Redeemable during seasonal flower-farm experiences
 price: 30
 status: published

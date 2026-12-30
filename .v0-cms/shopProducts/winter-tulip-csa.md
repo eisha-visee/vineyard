@@ -3,8 +3,8 @@ title: Winter Tulip CSA
 category: subscriptions
 sortOrder: 2
 eyebrow: Subscription · Winter
-image: /images/flower-farm/flower-field-hero.png
-imageAlt: Colorful blooms from the Lost Acres Flower Farm
+image: /images/shop/winter-tulip-csa.jpeg
+imageAlt: Overhead view of pink and coral tulip bunches wrapped in kraft paper
 note: North Granby farm pickup · Release dates announced seasonally
 price: 115
 status: published
