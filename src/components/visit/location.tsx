@@ -37,9 +37,10 @@ export function VisitLocation() {
         <figure className="bg-surface-mat border-outline-variant border p-3 lg:col-span-7">
           <div className="relative aspect-[16/10] overflow-hidden bg-surface-container">
             <Image
-              src="/images/vineyard-mercato/vineyard-hero.png"
-              alt="A sunlit patio looking out over the Lost Acres vineyard"
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_0019-1600-neGQUOx5AYxRAdBJroUjCuNjARE1QY.webp"
+              alt="Blooms of Lost Acres flag overlooking the flower fields at sunset"
               fill
+              unoptimized
               sizes="(min-width: 1024px) 58vw, 100vw"
               className="object-cover"
             />
