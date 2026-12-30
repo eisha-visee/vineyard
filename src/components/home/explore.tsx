@@ -35,7 +35,7 @@ function Experience({
           imageClassName={imageClassName}
         />
         <div className="flex flex-col gap-2">
-          <Eyebrow className={eyebrowClass}>{eyebrow}</Eyebrow>
+          <Eyebrow size="small" className={eyebrowClass}>{eyebrow}</Eyebrow>
           <h3 className="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface">
             {title}
           </h3>
@@ -57,7 +57,7 @@ export function Explore() {
           <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
             Two experiences. <em className="italic">One destination.</em>
           </h2>
-          <Eyebrow className="text-on-surface-variant">Explore Lost Acres</Eyebrow>
+          <Eyebrow size="small" className="text-on-surface-variant">Explore Lost Acres</Eyebrow>
         </div>
 
         <div className="grid grid-cols-1 items-stretch gap-12 lg:grid-cols-2">

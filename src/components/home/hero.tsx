@@ -21,7 +21,7 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-8">
         <div className="flex max-w-2xl flex-col items-start gap-6">
-          <Eyebrow className="text-primary-container inline-flex items-center gap-2">
+          <Eyebrow size="small" className="text-primary-container inline-flex items-center gap-2">
             <MapPin className="size-4 shrink-0" aria-hidden="true" />
             North Granby, Connecticut
           </Eyebrow>
