@@ -3,8 +3,8 @@ title: The fields, just for you.
 kind: private
 sortOrder: 1
 eyebrow: Something a Little More Special
-image: /images/home/dahlias.png
-imageAlt: Seasonal dahlias gathered in the flower barn
+image: /images/flower-farm/private-picking.jpeg
+imageAlt: A guest in a Blooms of Lost Acres tee holding a basket of freshly picked tulips beside the tulip beds
 status: published
 ---
 

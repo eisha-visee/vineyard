@@ -17,7 +17,7 @@ export function PrivatePicking({ offering }: { offering: FlowerOffering }) {
                   alt={offering.data.imageAlt ?? "Flowers at Lost Acres Flower Farm"}
                   fill
                   sizes="(min-width: 1024px) 50vw, 100vw"
-                  className="object-cover"
+                  className="object-cover object-[50%_32%]"
                 />
               </div>
               <figcaption className="font-body text-label-sm text-on-surface-variant pt-4 uppercase">
