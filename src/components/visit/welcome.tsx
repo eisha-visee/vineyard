@@ -1,6 +1,6 @@
 export function VisitWelcome() {
   return (
-    <section className="bg-surface-container border-outline-variant border-y py-16 md:py-24">
+    <section className="bg-surface-sage py-16 md:py-24">
       <div className="mx-auto flex max-w-3xl flex-col items-center gap-6 px-5 text-center md:px-8">
         <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
           However you spend your day, <em className="italic">spend a little of it</em> with us.

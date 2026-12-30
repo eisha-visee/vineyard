@@ -5,13 +5,13 @@ type ButtonVariant = "primary" | "outline" | "light" | "secondary";
 
 const VARIANTS: Record<ButtonVariant, string> = {
   primary:
-    "bg-primary text-on-primary hover:bg-secondary focus-visible:outline-primary",
+    "bg-secondary text-on-secondary hover:bg-wine focus-visible:outline-secondary",
   outline:
     "border border-primary text-primary hover:bg-primary hover:text-on-primary focus-visible:outline-primary",
   light:
-    "bg-surface text-on-surface hover:bg-primary-container focus-visible:outline-surface",
+    "bg-surface text-on-surface hover:bg-surface-sage focus-visible:outline-surface",
   secondary:
-    "bg-secondary text-on-secondary hover:bg-on-surface-sage focus-visible:outline-secondary",
+    "bg-wine text-on-primary hover:bg-primary focus-visible:outline-wine",
 };
 
 type ButtonProps = {

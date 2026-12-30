@@ -2,7 +2,7 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 
 export function FlowerFarmWelcome() {
   return (
-    <section className="bg-surface-container border-outline-variant border-b py-16 md:py-24">
+    <section className="bg-surface-sage py-16 md:py-24">
       <div className="mx-auto flex max-w-3xl flex-col items-center gap-6 px-5 text-center md:px-8">
         <Eyebrow className="text-secondary">A Little Blooms Therapy</Eyebrow>
         <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
