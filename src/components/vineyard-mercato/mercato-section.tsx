@@ -1,9 +1,9 @@
-import { Leaf, Utensils, Wheat, Store, Gift } from "lucide-react";
+import { Leaf, Utensils, Wheat, Store, Gift, ShoppingBasket } from "lucide-react";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { FramedImage } from "@/components/ui/framed-image";
 import { MERCATO } from "@/components/vineyard-mercato/content";
 
-const ICONS = { olive: Leaf, cheese: Utensils, bread: Wheat, market: Store, gift: Gift } as const;
+const ICONS = { olive: Leaf, provisions: ShoppingBasket, cheese: Utensils, bread: Wheat, market: Store, gift: Gift } as const;
 
 export function MercatoSection() {
   return (
