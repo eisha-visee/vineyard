@@ -69,7 +69,7 @@ export function VisitFaq() {
                   href="https://www.instagram.com/lostacresvineyard/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-body text-label-lg text-primary mt-4 inline-flex font-bold uppercase underline underline-offset-4 hover:text-tertiary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                  className="font-body text-label-lg text-primary mt-4 inline-flex font-bold uppercase underline underline-offset-4 hover:text-wine focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                 >
                   Follow along
                 </a>

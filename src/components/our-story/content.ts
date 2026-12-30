@@ -11,7 +11,7 @@ export const STORY_HERO = {
 export const STORY_SECTIONS = [
   {
     id: "meet-the-family",
-    background: "bg-surface-sage border-b border-outline-variant",
+    background: "bg-surface-container border-b border-outline-variant",
     eyebrow: "Meet the Family Behind Lost Acres",
     eyebrowClass: "text-secondary",
     titleStart: "We\u2019re ",
@@ -21,7 +21,7 @@ export const STORY_SECTIONS = [
       "With Italian roots on Gabby\u2019s side and Greek roots on Joe\u2019s, so much of what we love about life is inspired by our Mediterranean heritage. Good food, good wine, long conversations around the table and the belief that some of life\u2019s most meaningful moments happen when we slow down and spend time together.",
       "It\u2019s that same sentiment that we hope you\u2019ll experience every time you visit Lost Acres.",
     ],
-    textClass: "text-on-surface-sage",
+    textClass: "text-on-surface",
     image: {
       src: "/images/our-story/family-portrait.jpg",
       alt: "Gabby and Joe smiling with their children in a family portrait",
@@ -63,9 +63,9 @@ export const STORY_SECTIONS = [
   },
   {
     id: "new-chapter",
-    background: "bg-surface-sage border-y border-outline-variant",
+    background: "bg-surface-container border-y border-outline-variant",
     eyebrow: "From Blooms to Vines",
-    eyebrowClass: "text-tertiary",
+    eyebrowClass: "text-secondary",
     titleStart: "One property. One story. ",
     titleEmphasis: "One Lost Acres.",
     paragraphs: [
@@ -74,7 +74,7 @@ export const STORY_SECTIONS = [
       "Alongside the vineyard and flower farm, our Mediterranean-inspired Mercato will offer a thoughtfully curated selection of specialty foods, artisan goods and provisions, bringing a little taste of our Italian and Greek roots to North Granby.",
       "Two experiences, brought together by a shared love of hospitality, connection and life\u2019s simple pleasures.",
     ],
-    textClass: "text-on-surface-sage",
+    textClass: "text-on-surface",
     image: {
       src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_9179-iVLmAfzP6UoGmNO5jyX3er6vFyOEaC.jpg",
       alt: "Four family members standing together among oak wine barrels in the Lost Acres cellar",

@@ -33,7 +33,7 @@ const categories = [
 
 export function ShopOfferings() {
   return (
-    <section id="offerings" className="bg-surface-sage border-outline-variant border-y py-16 md:py-24">
+    <section id="offerings" className="bg-surface-container border-outline-variant border-y py-16 md:py-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 md:gap-16 md:px-8">
         <div className="flex max-w-2xl flex-col items-start gap-4">
           <Eyebrow className="text-secondary">Shop our offerings</Eyebrow>

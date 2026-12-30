@@ -5,7 +5,7 @@ import { FLOWER_FARM } from "@/components/vineyard-mercato/content";
 
 export function FlowerFarm() {
   return (
-    <section id="beyond-the-vines" className="bg-surface-sage border-outline-variant border-y py-16 md:py-24">
+    <section id="beyond-the-vines" className="bg-surface-container border-outline-variant border-y py-16 md:py-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-5 md:px-8">
         <div className="mx-auto flex max-w-3xl flex-col items-center gap-6 text-center">
           <Eyebrow>{FLOWER_FARM.eyebrow}</Eyebrow>

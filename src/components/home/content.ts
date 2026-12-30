@@ -9,7 +9,7 @@ export const NAV_LINKS = [
 export const SEASONAL_OFFERINGS = [
   {
     eyebrow: "Spring Harvest",
-    eyebrowClass: "text-tertiary",
+    eyebrowClass: "text-secondary",
     title: "Spring Tulip CSA",
     description:
       "Weekly field-cut heirloom tulips harvested at peak bud and wrapped in kraft paper for your table.",
@@ -31,7 +31,7 @@ export const SEASONAL_OFFERINGS = [
   },
   {
     eyebrow: "Cellar & Pantry",
-    eyebrowClass: "text-tertiary",
+    eyebrowClass: "text-secondary",
     title: "Featured Wines & Mercato",
     description:
       "Estate-grown pours alongside new Mediterranean arrivals: small-batch olive oils, cheeses, and pantry goods.",

@@ -1,23 +1,35 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand kit palette: #f5f0e5 cream, #1c1b18 ink, #c8ceb5 sage, #596047 olive, #b96346 terracotta, #632f35 burgundy */
-  --color-primary: #632f35;
-  --color-on-primary: #f5f0e5;
-  --color-primary-container: #f1e7dc;
+  /*
+   * Palette formula
+   * Primary 85%: Warm Ivory #F5F0E6 (60%) + Soft Black #1C1B18 (25%)
+   * Supporting 15%: Deep Olive #596047 (6%), Olive Cream #C8CEB5 (4%),
+   *                 Terracotta #B96346 (3%), Wine #632F35 (2%)
+   * Terracotta is decorative only (rules, underlines); it is too light for small text on ivory.
+   */
+  --color-ivory: #f5f0e6;
+  --color-ink: #1c1b18;
+  --color-olive: #596047;
+  --color-olive-cream: #c8ceb5;
+  --color-terracotta: #b96346;
+  --color-wine: #632f35;
+
+  --color-primary: #1c1b18;
+  --color-on-primary: #f5f0e6;
+  --color-primary-container: #e9e3d5;
   --color-secondary: #596047;
-  --color-on-secondary: #f5f0e5;
-  --color-tertiary: #8a3f26;
-  --color-terracotta-accent: #b96346;
-  --color-surface: #f5f0e5;
+  --color-on-secondary: #f5f0e6;
+  --color-tertiary: #b96346;
+  --color-surface: #f5f0e6;
   --color-on-surface: #1c1b18;
-  --color-on-surface-variant: #4a4640;
-  --color-surface-container: #ece6d8;
+  --color-on-surface-variant: #4b4740;
+  --color-surface-container: #ece6d9;
   --color-surface-sage: #c8ceb5;
   --color-on-surface-sage: #1c1b18;
-  --color-surface-mat: #faf7f0;
-  --color-outline: #b9b3a4;
-  --color-outline-variant: #dcd5c4;
+  --color-surface-mat: #faf7f1;
+  --color-outline: #b5ae9d;
+  --color-outline-variant: #d9d2c2;
   --color-success: #596047;
   --color-error: #ba1a1a;
 
@@ -74,7 +86,7 @@ body {
 }
 
 ::selection {
-  background: var(--color-primary);
+  background: var(--color-wine);
   color: var(--color-on-primary);
 }
 

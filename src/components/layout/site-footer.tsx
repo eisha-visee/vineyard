@@ -3,7 +3,7 @@ import { FOOTER_LINKS } from "@/components/home/content";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-on-surface text-surface border-primary border-t py-12">
+    <footer className="bg-on-surface text-surface border-tertiary border-t py-12">
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 px-5 md:flex-row md:items-center md:px-8">
         <div className="flex flex-col gap-4">
           <Image

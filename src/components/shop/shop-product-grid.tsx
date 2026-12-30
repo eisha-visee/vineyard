@@ -32,7 +32,7 @@ export function ShopProductGrid({
       <div className="mx-auto flex max-w-7xl flex-col gap-10 px-5 md:gap-12 md:px-8">
         <div className="flex flex-col gap-6 border-b border-outline-variant pb-8 lg:flex-row lg:items-end lg:justify-between">
           <div className="flex max-w-xl flex-col items-start gap-4">
-            <Eyebrow className="text-tertiary">A few of our favorites</Eyebrow>
+            <Eyebrow className="text-secondary">A few of our favorites</Eyebrow>
             <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
               Beautiful things for <em className="italic">beautiful moments.</em>
             </h2>
@@ -103,7 +103,7 @@ export function ShopProductGrid({
                   <button
                     type="button"
                     onClick={() => setBagCount((count) => count + 1)}
-                    className="bg-primary text-on-primary hover:bg-on-surface inline-flex min-h-12 w-full items-center justify-center rounded-full px-6 py-3 font-body text-label-lg font-bold uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                    className="bg-primary text-on-primary hover:bg-secondary inline-flex min-h-12 w-full items-center justify-center rounded-full px-6 py-3 font-body text-label-lg font-bold uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                   >
                     Add to bag
                   </button>

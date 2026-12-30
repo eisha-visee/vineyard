@@ -5,7 +5,7 @@ type ButtonVariant = "primary" | "outline" | "light" | "secondary";
 
 const VARIANTS: Record<ButtonVariant, string> = {
   primary:
-    "bg-primary text-on-primary hover:bg-on-surface focus-visible:outline-primary",
+    "bg-primary text-on-primary hover:bg-secondary focus-visible:outline-primary",
   outline:
     "border border-primary text-primary hover:bg-primary hover:text-on-primary focus-visible:outline-primary",
   light:

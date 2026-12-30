@@ -8,7 +8,7 @@ export function FoodAndWine() {
     <section id="food-and-wine" className="bg-surface py-16 md:py-24">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 md:px-8 lg:grid-cols-12">
         <div className="flex flex-col items-start gap-6 lg:col-span-5">
-          <Eyebrow className="text-tertiary">{FOOD_AND_WINE.eyebrow}</Eyebrow>
+          <Eyebrow className="text-secondary">{FOOD_AND_WINE.eyebrow}</Eyebrow>
           <h2 id="food-menu" className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">{FOOD_AND_WINE.titleStart}<em className="italic">{FOOD_AND_WINE.titleEmphasis}</em></h2>
           <div className="flex max-w-prose flex-col gap-4">
             {FOOD_AND_WINE.paragraphs.map((paragraph) => <p key={paragraph} className="font-body text-body-lg text-on-surface-variant text-pretty">{paragraph}</p>)}

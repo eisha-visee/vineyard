@@ -67,7 +67,7 @@ export function Explore() {
             alt="A couple sharing wine among the autumn vineyard rows at Lost Acres"
             imageClassName="object-[center_32%]"
             eyebrow="Sip, shop & savor."
-            eyebrowClass="text-tertiary"
+            eyebrowClass="text-secondary"
             title="Vineyard + Mercato"
             cta={
               <Button href="/vineyard-mercato">

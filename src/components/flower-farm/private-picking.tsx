@@ -27,7 +27,7 @@ export function PrivatePicking({ offering }: { offering: FlowerOffering }) {
           )}
         </div>
         <div className="flex flex-col items-start gap-6 lg:col-span-6">
-          <Eyebrow className="text-tertiary">{offering.data.eyebrow}</Eyebrow>
+          <Eyebrow className="text-secondary">{offering.data.eyebrow}</Eyebrow>
           <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
             The fields, <em className="italic">just for you.</em>
           </h2>

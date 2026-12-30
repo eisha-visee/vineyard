@@ -4,7 +4,7 @@ export function Welcome() {
   return (
     <section
       id="welcome"
-      className="bg-surface-sage border-outline-variant border-y py-16 md:py-24"
+      className="bg-surface-container border-outline-variant border-y py-16 md:py-24"
     >
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-5 text-center md:px-8">
         <Eyebrow>Welcome to Lost Acres</Eyebrow>
