@@ -29,7 +29,9 @@ export function Hero() {
             Lost Acres Vineyard <em className="italic">+ Mercato</em>
           </h1>
           <p className="font-display text-headline-md text-primary-container text-pretty">
-            Rooted in New England. Inspired by the Mediterranean.
+            Rooted in New England.
+            <br />
+            Inspired by the Mediterranean.
           </p>
           <div className="pt-2">
             <Button href="#welcome" variant="light">
