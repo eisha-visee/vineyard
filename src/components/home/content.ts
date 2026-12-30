@@ -24,8 +24,8 @@ export const SEASONAL_OFFERINGS = [
     title: "Pick-Your-Own Dahlia Season",
     description:
       "Wander the late-summer rows with snips in hand and compose your own vibrant seasonal arrangement.",
-    image: "/images/home/dahlias.png",
-    alt: "Deep burgundy dahlias arranged inside the whitewashed farm barn",
+    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PYO%20Dahlia%20Season-zzFjim6rIliUybrC3FqH2tdHteEB0c.jpeg",
+    alt: "A woman walks through colorful rows of dahlias at the flower farm",
     cta: "Explore PYO Dahlias",
     href: "#pyo-dahlia-season",
   },
