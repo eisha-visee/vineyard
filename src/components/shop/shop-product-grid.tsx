@@ -83,7 +83,7 @@ export function ShopProductGrid({
                   )}
                   <div className="flex items-start justify-between gap-4">
                     <div className="flex flex-col gap-2">
-                      <Eyebrow className="text-secondary">{product.data.eyebrow}</Eyebrow>
+                      <Eyebrow size="small" className="text-secondary">{product.data.eyebrow}</Eyebrow>
                       <h3 className="font-display text-headline-md text-on-surface">{product.title}</h3>
                     </div>
                     {typeof product.data.price === "number" && (

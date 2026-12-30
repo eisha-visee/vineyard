@@ -22,7 +22,7 @@ export function BloomSubscriptions({ offerings }: { offerings: FlowerOffering[] 
         <div className="border-y border-outline-variant divide-y divide-outline-variant lg:col-span-7">
           {offerings.map((offering) => (
             <article key={offering.slug} className="flex flex-col gap-2 py-7">
-              <Eyebrow className="text-secondary">{offering.data.eyebrow}</Eyebrow>
+              <Eyebrow size="small" className="text-secondary">{offering.data.eyebrow}</Eyebrow>
               <h3 className="font-display text-headline-md text-on-surface">{offering.title}</h3>
               <Content
                 markdown={offering.body}

@@ -31,7 +31,7 @@ export function InSeason() {
                 caption={
                   <span className="flex flex-col gap-4">
                     <span className="flex flex-col gap-1">
-                      <Eyebrow className={offering.eyebrowClass}>
+                      <Eyebrow size="small" className={offering.eyebrowClass}>
                         {offering.eyebrow}
                       </Eyebrow>
                       <span className="font-display text-title-lg text-on-surface block">
