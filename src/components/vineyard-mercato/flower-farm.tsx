@@ -17,7 +17,7 @@ export function FlowerFarm() {
           </div>
         </div>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-          {FLOWER_FARM.images.map((image) => <div key={image.src} className="bg-surface-mat border-outline-variant border p-4"><div className="relative aspect-[4/5] overflow-hidden"><Image src={image.src} alt={image.alt} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" style={{ objectPosition: image.objectPosition }} /></div></div>)}
+          {FLOWER_FARM.images.map((image) => <div key={image.src} className="bg-surface-mat border-outline-variant border p-4"><div className="relative aspect-[4/5] overflow-hidden"><Image src={image.src} alt={image.alt} fill sizes={image.sizes} quality={90} className="object-cover" style={{ objectPosition: image.objectPosition }} /></div></div>)}
         </div>
       </div>
     </section>
