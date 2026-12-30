@@ -5,17 +5,17 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 
 export function BloomBucks({ offerings }: { offerings: FlowerOffering[] }) {
   return (
-    <section id="bloom-bucks" className="bg-wine text-on-primary py-16 md:py-24">
+    <section id="bloom-bucks" className="bg-surface-sage border-y border-outline-variant py-16 md:py-24">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-8 px-5 text-center md:px-8">
         <div className="flex max-w-3xl flex-col items-center gap-5">
-          <Eyebrow className="text-surface-sage">Give a little Blooms Therapy</Eyebrow>
-          <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance">
+          <Eyebrow className="text-secondary">Give a little Blooms Therapy</Eyebrow>
+          <h2 className="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
             Give something beautiful <em className="italic">to look forward to.</em>
           </h2>
-          <p className="font-body text-body-lg text-primary-container text-pretty">
+          <p className="font-body text-body-lg text-on-surface-sage text-pretty">
             For the person who treasures experiences over things, Bloom Bucks are an invitation to make memories among the blooms. Gift a little uninterrupted me time, a mother-daughter afternoon, a date with someone special or a beautiful day with a friend.
           </p>
-          <p className="font-body text-body-md text-primary-container text-pretty">
+          <p className="font-body text-body-md text-on-surface-variant text-pretty">
             Redeemable during Pick-Your-Own Tulip or Dahlia Season.
           </p>
         </div>
@@ -35,7 +35,7 @@ export function BloomBucks({ offerings }: { offerings: FlowerOffering[] }) {
             </article>
           ))}
         </div>
-        <Button href="#plan-your-visit" variant="light" withArrow>
+        <Button href="#plan-your-visit" variant="primary" withArrow>
           Ask about Bloom Bucks
         </Button>
       </div>

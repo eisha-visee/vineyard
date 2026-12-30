@@ -11,7 +11,7 @@ export const STORY_HERO = {
 export const STORY_SECTIONS = [
   {
     id: "meet-the-family",
-    background: "bg-surface-sage",
+    background: "bg-surface-container border-b border-outline-variant",
     eyebrow: "Meet the Family Behind Lost Acres",
     eyebrowClass: "text-secondary",
     titleStart: "We\u2019re ",

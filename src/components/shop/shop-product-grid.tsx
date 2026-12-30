@@ -103,7 +103,7 @@ export function ShopProductGrid({
                   <button
                     type="button"
                     onClick={() => setBagCount((count) => count + 1)}
-                    className="bg-secondary text-on-secondary hover:bg-wine inline-flex min-h-12 w-full items-center justify-center rounded-full px-6 py-3 font-body text-label-lg font-bold uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                    className="bg-primary text-on-primary hover:bg-secondary inline-flex min-h-12 w-full items-center justify-center rounded-full px-6 py-3 font-body text-label-lg font-bold uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                   >
                     Add to bag
                   </button>
