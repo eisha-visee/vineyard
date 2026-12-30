@@ -4,7 +4,7 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 
 export function ShopHero() {
   return (
-    <section className="relative flex min-h-[600px] items-center overflow-hidden bg-on-surface md:min-h-[720px]">
+    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
       <Image
         src="/images/shop/hero-tulip-bouquets.webp"
         alt="Overhead view of freshly cut tulip bouquets wrapped in kraft paper"
@@ -17,7 +17,7 @@ export function ShopHero() {
         aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-r from-on-surface/90 via-on-surface/65 to-on-surface/25"
       />
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 py-24 md:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-8">
         <div className="flex max-w-3xl flex-col items-start gap-6">
           <Eyebrow className="text-primary-container">The Lost Acres Shop</Eyebrow>
           <h1 className="font-display text-display-xl-mobile text-surface text-balance md:text-display-xl">
