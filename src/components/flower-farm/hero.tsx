@@ -11,7 +11,7 @@ export function FlowerFarmHero() {
         fill
         priority
         quality={100}
-        sizes="100vw"
+        sizes="max(100vw, 178vh)"
         className="object-cover object-[65%_center]"
       />
       <div
