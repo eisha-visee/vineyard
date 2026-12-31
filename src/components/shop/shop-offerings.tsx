@@ -41,27 +41,25 @@ export function ShopOfferings() {
             From our fields <em className="italic">to your home.</em>
           </h2>
         </div>
-        <div className="border-outline-variant divide-outline-variant border-t divide-y">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           {categories.map((category) => (
-            <article key={category.id} className="grid grid-cols-1 items-start gap-6 py-10 lg:grid-cols-12 lg:gap-8">
-              <div className="flex flex-col gap-3 lg:col-span-5">
+            <article key={category.id} className="bg-surface flex flex-col gap-6 p-6 md:p-8">
+              <div className="flex flex-col gap-3">
                 <Eyebrow className="text-secondary">{category.eyebrow}</Eyebrow>
-                <h3 className="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                <h3 className="font-display text-[22px] leading-7 text-on-surface text-balance">
                   {category.title}
                 </h3>
               </div>
-              <div className="flex flex-col gap-5 lg:col-span-4">
-                <p className="font-body text-body-md text-on-surface-sage text-pretty">
-                  {category.description}
-                </p>
-                <ul className="border-outline-variant flex flex-col gap-2 border-t pt-4">
-                  {category.items.map((item) => (
-                    <li key={item} className="font-body text-body-sm text-on-surface">{item}</li>
-                  ))}
-                </ul>
-              </div>
-              <div className="flex lg:col-span-3 lg:justify-end">
-                <Button href={`#featured-products`} variant="outline" withArrow>
+              <p className="font-body text-body-md text-on-surface-sage text-pretty">
+                {category.description}
+              </p>
+              <ul className="border-outline-variant flex flex-col gap-2 border-t pt-4">
+                {category.items.map((item) => (
+                  <li key={item} className="font-body text-body-sm text-on-surface">{item}</li>
+                ))}
+              </ul>
+              <div className="mt-auto pt-4">
+                <Button href={`#featured-products`} variant="outline" withArrow className="w-full">
                   {category.action}
                 </Button>
               </div>
