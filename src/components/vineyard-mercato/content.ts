@@ -4,8 +4,8 @@ export const VINEYARD_HERO = {
   titleEmphasis: "Mediterranean.",
   subtitle:
     "Discover good wine, thoughtfully curated provisions and the simple pleasure of time spent together in the rolling hills of North Granby, Connecticut.",
-  image: "/images/vineyard-mercato/vineyard-hero.png",
-  alt: "Sunlit vineyard patio and tasting room overlooking vineyard rows in North Granby",
+  image: "/images/vineyard-mercato/vineyard-hero-couple.webp",
+  alt: "A smiling couple holding glasses of white wine among the vineyard rows at Lost Acres",
 } as const;
 
 export const VINEYARD_INTRO = {

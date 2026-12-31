@@ -5,14 +5,15 @@ import { VINEYARD_HERO, VISIT } from "@/components/vineyard-mercato/content";
 
 export function VineyardHero() {
   return (
-    <section className="bg-on-surface relative flex min-h-[74vh] items-center overflow-hidden py-24">
+    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
       <Image
         src={VINEYARD_HERO.image}
         alt={VINEYARD_HERO.alt}
         fill
         priority
+        quality={100}
         sizes="100vw"
-        className="object-cover"
+        className="object-cover object-[center_40%]"
       />
       <div aria-hidden="true" className="from-on-surface/90 via-on-surface/65 to-on-surface/25 absolute inset-0 bg-gradient-to-r" />
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 md:px-8">
