@@ -11,7 +11,8 @@ export function Hero() {
         alt="The Lost Acres family walking together on the vineyard lawn beside the red barn"
         fill
         priority
-        sizes="100vw"
+        quality={100}
+        sizes="max(100vw, 150vh)"
         className="object-cover object-[center_45%] md:object-[center_55%]"
       />
       <div

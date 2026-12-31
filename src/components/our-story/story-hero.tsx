@@ -10,7 +10,8 @@ export function StoryHero() {
         alt={STORY_HERO.alt}
         fill
         priority
-        sizes="100vw"
+        quality={100}
+        sizes="max(100vw, 150vh)"
         className="object-cover"
       />
       <div

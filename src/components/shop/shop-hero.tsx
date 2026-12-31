@@ -10,6 +10,7 @@ export function ShopHero() {
         alt="Overhead view of freshly cut tulip bouquets wrapped in kraft paper"
         fill
         priority
+        quality={100}
         sizes="100vw"
         className="object-cover object-center"
       />

@@ -12,7 +12,7 @@ export function VineyardHero() {
         fill
         priority
         quality={100}
-        sizes="100vw"
+        sizes="max(100vw, 150vh)"
         className="object-cover object-[center_40%]"
       />
       <div aria-hidden="true" className="from-on-surface/90 via-on-surface/65 to-on-surface/25 absolute inset-0 bg-gradient-to-r" />
