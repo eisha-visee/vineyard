@@ -46,7 +46,7 @@ export function ShopOfferings() {
             <article key={category.id} className="bg-surface flex flex-col gap-6 p-6 md:p-8">
               <div className="flex flex-col gap-3">
                 <Eyebrow className="text-secondary">{category.eyebrow}</Eyebrow>
-                <h3 className="font-display text-headline-lg-mobile text-on-surface text-balance">
+                <h3 className="font-display text-[22px] leading-7 text-on-surface text-balance">
                   {category.title}
                 </h3>
               </div>
