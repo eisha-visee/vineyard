@@ -3,14 +3,15 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 
 export function VisitHero() {
   return (
-    <section className="bg-on-surface relative flex min-h-[72vh] items-center overflow-hidden py-24">
+    <section className="bg-on-surface relative flex min-h-screen min-h-svh items-center overflow-hidden py-24">
       <Image
-        src="/images/vineyard-mercato/vineyard-hero.png"
-        alt="The Lost Acres vineyard patio and tasting barn in the North Granby hills"
+        src="/images/visit/visit-hero-dahlias.webp"
+        alt="Pink dahlias blooming in the cutting garden at Lost Acres beneath a golden evening sky"
         fill
         priority
+        quality={100}
         sizes="100vw"
-        className="object-cover"
+        className="object-cover object-[center_50%]"
       />
       <div
         aria-hidden="true"
